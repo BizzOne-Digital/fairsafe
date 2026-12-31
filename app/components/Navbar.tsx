@@ -9,7 +9,7 @@ import { Menu, X, Phone } from "lucide-react";
 const links = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
-  { href: "/classes", label: "Classes" },
+  { href: "/film-craft-services", label: "FACS for Film & TV" },
   { href: "/about", label: "About" },
   { href: "/gallery", label: "Gallery" },
   { href: "/contact", label: "Contact" },
@@ -105,7 +105,7 @@ export default function Navbar() {
           className="hidden lg:flex"
           style={{
             alignItems: "center",
-            gap: "2rem",
+            gap: "clamp(1rem, calc(6.25vw - 48px), 2rem)",
             listStyle: "none",
           }}
         >
@@ -125,6 +125,7 @@ export default function Navbar() {
                     fontSize: "0.84rem",
                     fontWeight: 700,
                     letterSpacing: "0.08em",
+                    whiteSpace: "nowrap",
                     textTransform: "uppercase",
                     transition: "0.2s ease",
                     position: "relative",

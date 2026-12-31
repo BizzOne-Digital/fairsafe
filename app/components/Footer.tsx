@@ -213,6 +213,7 @@ export default function Footer() {
             >
               {[
                 ["Home", "/"],
+                ["FACS for Film & TV", "/film-craft-services"],
                 ["About Us", "/about"],
                 ["Gallery", "/gallery"],
                 ["Contact", "/contact"],
@@ -260,6 +261,7 @@ export default function Footer() {
                 ["Worksite & Construction", "/services#worksite-construction"],
                 ["Safety Staffing", "/services#safety-staffing"],
                 ["Industrial Sites", "/services#industrial-sites"],
+                ["Film & Craft Services", "/services#film-craft-services"],
                 ["Special Offers", "/services#offers"],
                 ["All Services", "/services"],
               ].map(([l, h]) => (

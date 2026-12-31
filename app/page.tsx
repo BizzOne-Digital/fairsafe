@@ -4,8 +4,7 @@ import Ticker from "./components/Ticker";
 import {
   ShieldCheck, Zap, DollarSign, Users, HeartPulse,
   HardHat, Calendar, Award, Phone, ArrowRight,
-  MapPin, Star, CheckCircle, Building2, Trophy, Clock,
-  FileText, Shield
+  CheckCircle, Clapperboard, FileText, Shield
 } from "lucide-react";
 
 export default function Home() {
@@ -423,12 +422,17 @@ export default function Home() {
             </p>
           </div>
 
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))", gap: 24 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))", gap: 24 }}>
             {[
               {
                 img: "/img/IMG_0151.png", icon: <Calendar size={22} />,
                 title: "EVENT FIRST AID", tag: "Festivals · Sports · Corporate",
                 desc: "Full coverage for public and private events — youth sports, festivals, community gatherings — anywhere in Metro Vancouver.",
+              },
+              {
+                img: "/film/facs-first-aid-on-set.webp", icon: <Clapperboard size={22} />,
+                title: "FILM & TELEVISION", tag: "First Aid · Craft Services · FACS",
+                desc: "On-set first aid and craft services for film, television, and commercial productions. Keeping cast and crew safe, supported, and production-ready from call time to wrap.",
               },
               {
                 img: "/images/service-worksite.jpg", icon: <HardHat size={22} />,
@@ -450,7 +454,7 @@ export default function Home() {
                   <div style={{ color: "#7C3AED", marginBottom: 14 }}>{s.icon}</div>
                   <h3 style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: "1.5rem", letterSpacing: "0.04em", marginBottom: 10 }}>{s.title}</h3>
                   <p style={{ color: "rgba(26,10,46,0.6)", fontSize: "0.88rem", lineHeight: 1.7, marginBottom: 16 }}>{s.desc}</p>
-                  <span style={{ background: "rgba(124,58,237,0.1)", color: "#7C3AED", border: "1px solid rgba(124,58,237,0.2)", padding: "4px 14px", borderRadius: 999, fontSize: "0.72rem", fontWeight: 700, letterSpacing: "0.08em" }}>{s.tag}</span>
+                  <span style={{ display: "inline-block", background: "rgba(124,58,237,0.1)", color: "#7C3AED", border: "1px solid rgba(124,58,237,0.2)", padding: "4px 14px", borderRadius: 999, fontSize: "0.72rem", fontWeight: 700, letterSpacing: "0.08em" }}>{s.tag}</span>
                 </div>
               </div>
             ))}
@@ -469,7 +473,7 @@ export default function Home() {
         <div style={{ maxWidth: 1280, margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))", gap: 72, alignItems: "center" }}>
           <div style={{ position: "relative", height: 520 }}>
             <div style={{ position: "absolute", top: 0, left: 0, width: "75%", height: "75%", borderRadius: 12, overflow: "hidden" }}>
-              <Image src="/images/gallery1.jpg" alt="FAIRSAFE team field" fill sizes="(max-width: 768px) 75vw, 40vw" style={{ objectFit: "cover" }} />
+              <Image src="/images/event-tent.webp" alt="FAIRSAFE first aid tent at a sports field" fill sizes="(max-width: 768px) 75vw, 40vw" style={{ objectFit: "cover" }} />
             </div>
             <div style={{ position: "absolute", bottom: 0, right: 0, width: "55%", height: "55%", borderRadius: 12, overflow: "hidden", border: "4px solid #FFFFFF" }}>
               <Image src="/images/gallery6.jpg" alt="FAIRSAFE coverage" fill sizes="(max-width: 768px) 55vw, 30vw" style={{ objectFit: "cover" }} />
@@ -561,7 +565,7 @@ export default function Home() {
             style={{
               display: "grid",
               gridTemplateColumns: "1.1fr 1.1fr 1fr",
-              gridTemplateRows: "280px 280px",
+              gridTemplateRows: "repeat(3, 230px)",
               gap: 12,
             }}
           >
@@ -569,7 +573,7 @@ export default function Home() {
               className="gallery-item gallery-large"
               style={{
                 gridColumn: "1",
-                gridRow: "1 / 3",
+                gridRow: "1 / 4",
                 borderRadius: 10,
                 overflow: "hidden",
                 position: "relative",
@@ -596,7 +600,7 @@ export default function Home() {
               className="gallery-item hoodie-item"
               style={{
                 gridColumn: "2",
-                gridRow: "1 / 3",
+                gridRow: "1 / 4",
                 borderRadius: 10,
                 overflow: "hidden",
                 position: "relative",
@@ -643,6 +647,25 @@ export default function Home() {
               <Image
                 src="/images/gallery7.jpg"
                 alt="FAIRSAFE"
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 33vw"
+                style={{ objectFit: "cover" }}
+              />
+            </div>
+
+            <div
+              className="gallery-item"
+              style={{
+                gridColumn: "3",
+                gridRow: "3",
+                borderRadius: 10,
+                overflow: "hidden",
+                position: "relative",
+              }}
+            >
+              <Image
+                src="/images/gallery4.jpg"
+                alt="Wide view of the FAIRSAFE classroom"
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 33vw"
                 style={{ objectFit: "cover" }}
@@ -781,98 +804,6 @@ export default function Home() {
                 <div style={{ color: "#7C3AED", display: "flex", justifyContent: "center", background: "rgba(124,58,237,0.1)", width: 52, height: 52, borderRadius: 12, alignItems: "center", margin: "0 auto 20px" }}>{w.icon}</div>
                 <h4 style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: "1.3rem", letterSpacing: "0.04em", marginBottom: 10 }}>{w.title}</h4>
                 <p style={{ fontSize: "0.875rem", color: "rgba(26,10,46,0.6)", lineHeight: 1.65 }}>{w.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── SERVICE AREA STRIP ── */}
-      <section style={{ background: "#F8F5FF", padding: "80px 5%", borderTop: "1px solid rgba(255,255,255,0.05)" }}>
-        <div style={{ maxWidth: 1280, margin: "0 auto" }}>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))", gap: 64, alignItems: "center" }}>
-            <div>
-              <div className="section-label">Where We Operate</div>
-              <h2 style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: "clamp(2rem,4vw,3rem)", letterSpacing: "0.02em", marginBottom: 20 }}>
-                METRO VANCOUVER &<br /><span style={{ color: "#7C3AED" }}>LOWER MAINLAND</span>
-              </h2>
-              <p style={{ color: "rgba(26,10,46,0.6)", lineHeight: 1.8, fontSize: "0.95rem", marginBottom: 32 }}>
-                We deploy certified safety personnel across the entire Metro Vancouver region — from Whistler to Abbotsford. Wherever your event or worksite is, we&apos;ll be there.
-              </p>
-              <Link href="/contact" className="btn-primary">Book Coverage Now</Link>
-            </div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 10 }}>
-              {["Vancouver", "Burnaby", "Richmond", "Surrey", "Coquitlam", "N. Vancouver", "W. Vancouver", "Langley", "Abbotsford", "Delta", "Maple Ridge", "New West"].map(city => (
-                <div key={city} style={{ background: "rgba(26,10,46,0.05)", border: "1px solid rgba(26,10,46,0.08)", borderRadius: 8, padding: "10px 14px", fontSize: "0.8rem", color: "rgba(26,10,46,0.6)", display: "flex", alignItems: "center", gap: 7 }}>
-                  <MapPin size={11} color="#7C3AED" /> {city}
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── TESTIMONIAL / SOCIAL PROOF ── */}
-      <section style={{ background: "#FFFFFF", padding: "100px 5%" }}>
-        <div style={{ maxWidth: 1280, margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: 64 }}>
-            <div className="section-label">Trusted By</div>
-            <h2 style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: "clamp(2.2rem,4vw,3.4rem)", letterSpacing: "0.02em" }}>
-              WHAT CLIENTS <span style={{ color: "#7C3AED" }}>SAY</span>
-            </h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))", gap: 24 }}>
-            {[
-              {
-                quote: "FAIRSAFE had their attendant on-site before we even opened gates. Professional, prepared, and genuinely affordable. Exactly what we needed for our community event.",
-                name: "Community Event Organizer", role: "North Vancouver", initials: "CE"
-              },
-              { quote: "We needed last-minute first aid coverage for our construction site — FAIRSAFE came through same day. Certified, on time, and cheaper than any other quote we got.", name: "Site Supervisor", role: "Construction Project, Burnaby", initials: "SS" },
-              { quote: "Booked them for a 3-day festival. The multi-day discount was a great deal and the team was outstanding throughout. Will use FAIRSAFE for all future events.", name: "Event Coordinator", role: "Lower Mainland Festival", initials: "EC" },
-            ].map((t, i) => (
-              <div key={i} className="card" style={{ padding: 36 }}>
-                <div style={{ display: "flex", gap: 4, marginBottom: 20 }}>
-                  {[...Array(5)].map((_, j) => <Star key={j} size={14} fill="#7C3AED" color="#7C3AED" />)}
-                </div>
-                <p style={{ color: "rgba(26,10,46,0.7)", lineHeight: 1.75, fontSize: "0.92rem", marginBottom: 28, fontStyle: "italic" }}>&quot;{t.quote}&quot;</p>
-                <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-                  <div style={{ width: 42, height: 42, borderRadius: "50%", background: "#7C3AED", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 700, fontSize: "0.8rem", flexShrink: 0, color: "white" }}>{t.initials}</div>
-                  <div>
-                    <div style={{ fontWeight: 600, fontSize: "0.9rem" }}>{t.name}</div>
-                    <div style={{ fontSize: "0.78rem", color: "#6B6080" }}>{t.role}</div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── INDUSTRIES WE SERVE ── */}
-      <section style={{ background: "#F8F5FF", padding: "80px 5%" }}>
-        <div style={{ maxWidth: 1280, margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: 52 }}>
-            <div className="section-label">Industries</div>
-            <h2 style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: "clamp(2rem,4vw,3.2rem)", letterSpacing: "0.02em" }}>
-              WHO WE <span style={{ color: "#7C3AED" }}>SERVE</span>
-            </h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(180px,1fr))", gap: 16 }}>
-            {[
-              { icon: <Building2 size={28} />, label: "Construction" },
-              { icon: <Trophy size={28} />, label: "Sports Events" },
-              { icon: <Users size={28} />, label: "Community Events" },
-              { icon: <HardHat size={28} />, label: "Industrial Sites" },
-              { icon: <Calendar size={28} />, label: "Festivals" },
-              { icon: <Clock size={28} />, label: "24/7 Worksites" },
-            ].map(ind => (
-              <div key={ind.label} style={{
-                background: "rgba(26,10,46,0.04)",
-                border: "1px solid rgba(26,10,46,0.08)",
-                borderRadius: 12, padding: "28px 20px", textAlign: "center",
-              }}>
-                <div style={{ color: "#7C3AED", display: "flex", justifyContent: "center", marginBottom: 14 }}>{ind.icon}</div>
-                <div style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: "1.1rem", letterSpacing: "0.06em", color: "black" }}>{ind.label}</div>
               </div>
             ))}
           </div>

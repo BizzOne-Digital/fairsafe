@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# original photo archives (large, contain phone metadata)
+/public/dec/*.zip

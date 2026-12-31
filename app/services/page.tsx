@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { HardHat, Calendar, Users, ShieldCheck, HeartPulse, Zap, ArrowRight, CheckCircle, Building2, Clock } from "lucide-react";
+import { HardHat, Calendar, Users, ShieldCheck, HeartPulse, Zap, ArrowRight, CheckCircle, Building2, Clock, Clapperboard } from "lucide-react";
 
 export const metadata = { title: "Services – FAIRSAFE First aid & Safety Solutionss" };
 
@@ -72,6 +72,17 @@ export default function ServicesPage() {
         "Scalable staffing for facility size",
       ],
     },
+    {
+      id: "film-craft-services",
+      img: "/film/facs-on-set-setup.webp",
+      icon: <Clapperboard size={28} />,
+      title: "FILM FIRST AID & CRAFT SERVICES",
+      subtitle: "Film · Television · Commercials · Independent Productions",
+      desc: "From early morning call times to late-night wraps, FAIRSAFE provides professional on-set First Aid and Craft Services (FACS), keeping your cast and crew safe, energized, and well looked after.",
+      extra: "Our fully equipped non-truck setup delivers quality craft services, generous portions, a wide selection of snacks and beverages, and professional first aid coverage while keeping production costs low.",
+      features: [],
+      cta: { label: "Explore Film & Craft Services", href: "/film-craft-services" },
+    },
   ];
 
   return (
@@ -93,6 +104,7 @@ export default function ServicesPage() {
               ["Worksite & Construction", "#worksite-construction"],
               ["Safety Staffing", "#safety-staffing"],
               ["Industrial Sites", "#industrial-sites"],
+              ["Film & Craft Services", "#film-craft-services"],
             ].map(([label, href]) => (
               <a
   key={href}
@@ -151,16 +163,16 @@ export default function ServicesPage() {
                 <p style={{ color: "rgba(26,10,46,0.7)", lineHeight: 1.85, marginBottom: 16, fontSize: "0.95rem" }}>{s.desc}</p>
                 <p style={{ color: "rgba(26,10,46,0.55)", lineHeight: 1.85, marginBottom: 28, fontSize: "0.9rem" }}>{s.extra}</p>
 
-                <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: 11, marginBottom: 36 }}>
+                {s.features.length > 0 && <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: 11, marginBottom: 36 }}>
                   {s.features.map(f => (
                     <li key={f} style={{ display: "flex", alignItems: "center", gap: 12, color: "rgba(26,10,46,0.7)", fontSize: "0.9rem" }}>
                       <ShieldCheck size={15} color="#7C3AED" style={{ flexShrink: 0 }} /> {f}
                     </li>
                   ))}
-                </ul>
+                </ul>}
 
-                <Link href="/contact" className="btn-primary" style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
-                  Get a Quote <ArrowRight size={16} />
+                <Link href={s.cta?.href ?? "/contact"} className="btn-primary" style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
+                  {s.cta?.label ?? "Get a Quote"} <ArrowRight size={16} />
                 </Link>
               </div>
             </div>
